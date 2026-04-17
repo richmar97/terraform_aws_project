@@ -1,10 +1,9 @@
 # terraform_aws_project
 # 🌐 Terraform AWS Networking Project
 
-## 📌 Description
+## Description
 
 This project provisions a basic AWS networking setup using Terraform.
-
 It currently includes:
 
 * A custom VPC
@@ -17,7 +16,7 @@ It currently includes:
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 The current setup creates:
 
@@ -29,7 +28,7 @@ The current setup creates:
 
 ---
 
-## ⚙️ Requirements
+## Requirements
 
 Make sure you have the following installed and configured:
 
@@ -39,7 +38,7 @@ Make sure you have the following installed and configured:
 
 ---
 
-## 🚀 Usage
+## Usage
 
 Clone the repository and navigate into the project directory:
 
@@ -68,7 +67,7 @@ terraform apply
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 * `main.tf` → contains the infrastructure resources
 * (optional) `variables.tf` → input variables (to be added)
@@ -76,15 +75,15 @@ terraform apply
 
 ---
 
-## 🔒 Notes
+## Notes
 
-* `.terraform/` is excluded via `.gitignore`
+* `.terraform/` is excluded via `.gitignore` because GitHub allows a size less than 100 MiB
 * `terraform.tfstate` is not committed for security reasons
 * This setup is intended for **development/testing purposes**
 
 ---
 
-## 🔜 Upcoming Features
+## Upcoming Features
 
 Planned additions to this project:
 
@@ -96,12 +95,14 @@ Planned additions to this project:
 
 ---
 
-## 🧠 Author Notes
+## Author Notes
 
 This project is part of my learning journey in:
 
 * Terraform
 * AWS
-* Infrastructure as Code (IaC)
+* Infrastructure as Code (I-a-a-S)
+
+I am preparing for the AWS Solutions Architect Associate certificate and I am happy to share my progress with you! 
 
 More updates coming soon 🚀
