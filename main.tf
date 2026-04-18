@@ -47,3 +47,29 @@ resource "aws_route_table_association" "mtc_public_assoc" {
 
 #terraform fmt to make structure nice 
 
+resource "aws_security_group" "mtc_sg" {
+  name        = "dev_sg"
+  description = "dev security group"
+  vpc_id      = aws_vpc.mtc_vpc.id
+
+  ingress { #incoming traffic 
+    from_port = 0
+    to_port   = 0
+    protocol  = "-1"
+    #every protocol such as ports are allowed
+    cidr_blocks = ["0.0.0.0/0"] #wont show everybody your IP 
+  }
+
+  egress {
+    from_port   = 0
+    to_port     = 0
+    protocol    = "-1"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
+}
+
+resource "aws_key_pair" "mtc_key_pair" {
+  key_name = "mtc_key_pair"
+  public_key = file("~/.ssh/mtckey.pub")
+}
+
